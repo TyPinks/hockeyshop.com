@@ -1,0 +1,100 @@
+
+/* Main page styling */
+
+body {
+    background-color: gray;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: black;
+}
+
+/* Headings and paragraphs */
+
+h1, h2, h3, p, ul, ol {
+    color: black;
+}
+
+h1 {
+    text-align: center;
+    font-size: 36px;
+}
+
+h2 {
+    text-decoration: underline;
+}
+
+h3 {
+    text-align: center;
+}
+
+p {
+    font-size: 16px;
+}
+
+/* Navigation */
+
+nav {
+    text-align: center;
+    padding: 15px;
+    background-color: #333333;
+}
+
+/* Buttons */
+
+button {
+    padding: 10px 15px;
+    background-color: bisque;
+    color: black;
+    border-radius: 8px;
+    border: none;
+    margin: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: white;
+}
+
+/* Sections */
+
+section {
+    background-color: lightgray;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* Product images */
+
+img {
+    margin: 15px;
+    border-radius: 10px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Products */
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.product {
+    text-align: center;
+}
+
+/* Footer */
+
+footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer p {
+    color: white;
+}
